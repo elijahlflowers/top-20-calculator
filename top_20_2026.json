@@ -1,1 +1,5552 @@
-{"average_weight":0.0,"custom_order":["ZywOo","flameZ","donk","m0NESY","makazze","ropz","b1t","KSCERATO","sh1ro","phzy","zweih","Staehr","molodoy","Spinx","lauNX","910","dziugss","dem0n","jabbi","w0nderful","Wicadia","xertioN","esenthial","tN1R","cmtry","torzsi","yuurih","nota","NiKo","kyousuke","latto","luchov","dumau","insani","REZ","dgt","hypex","Tauson"],"event_tier_dict":{"A":2.0,"B":1.5,"C":1.3,"D":1.15,"F":1.0,"S":3.5,"major":5.0},"events":[{"event_color":{"a":1.0,"b":0.0745098069310188,"g":0.427450984716415,"r":0.713725507259369},"event_index":25,"event_name":"BLAST Rivals Season 2","event_tier_index":2,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":10,"player_name":"KSCERATO","rating":1.55},{"award_type":2,"custom_award_value":1.25,"maps_played":10,"player_name":"molodoy","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"donk","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"m0NESY","rating":1.24},{"award_type":2,"custom_award_value":1.25,"maps_played":7,"player_name":"ropz","rating":1.32},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"flameZ","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"xfl0ud","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"kyousuke","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"sh1ro","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"xelex","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"PR","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"Spinx","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"xertioN","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"try","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"yuurih","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"latto","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"NertZ","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"NiKo","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"YEKINDAR","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"HeavyGod","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"tN1R","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"dziugss","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"torzsi","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"dumau","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"dem0n","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"ZywOo","rating":0.91}]},{"event_color":{"a":1.0,"b":0.243137255311012,"g":0.0313725508749485,"r":0.0274509806185961},"event_index":24,"event_name":"IEM Beijing","event_tier_index":2,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":11,"player_name":"xertioN","rating":1.28},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"w0nderful","rating":1.42},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"Spinx","rating":1.33},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"torzsi","rating":1.33},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"b1t","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"xelex","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"Techno","rating":1.18},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"PR","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"kyousuke","rating":1.29},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"try","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"HeavyGod","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"molodoy","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"m0NESY","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"HUASOPEEK","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"Magnojez","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"KSCERATO","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"910","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"YEKINDAR","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"latto","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"NiKo","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"frozen","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"NertZ","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"makazze","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"dgt","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"yuurih","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"dumau","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"esenthial","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"Jimpphat","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"zorte","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"XANTARES","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"Wicadia","rating":0.88},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"zweih","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"luchov","rating":0.79}]},{"event_color":{"a":1.0,"b":0.898039221763611,"g":0.313725501298904,"r":0.137254908680916},"event_index":23,"event_name":"PGL Masters Bucharest","event_tier_index":2,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":21,"player_name":"YEKINDAR","rating":1.27},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"zorte","rating":1.31},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"ZywOo","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"PR","rating":1.19},{"award_type":2,"custom_award_value":1.25,"maps_played":21,"player_name":"molodoy","rating":1.18},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"syph0","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dem0n","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"w0nderful","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"donk","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"latto","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Magnojez","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"Jimpphat","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"Spinx","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":21,"player_name":"KSCERATO","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"b1t","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"torzsi","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"xertioN","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"makazze","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"ropz","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dumau","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"flameZ","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":21,"player_name":"yuurih","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HeavyGod","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"xelex","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xfl0ud","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"try","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HUASOPEEK","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"n1ssim","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"sh1ro","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dziugss","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"luchov","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"910","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"Wicadia","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"tN1R","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Techno","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"NertZ","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dgt","rating":0.85},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"XANTARES","rating":0.83}]},{"event_color":{"a":1.0,"b":0.0,"g":0.894117653369904,"r":0.921568632125854},"event_index":22,"event_name":"ESL Pro League Season 24","event_tier_index":3,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":16,"player_name":"ZywOo","rating":1.44},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"ropz","rating":1.31},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"flameZ","rating":1.3},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"m0NESY","rating":1.28},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"Wicadia","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"Spinx","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"donk","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"NiKo","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"w0nderful","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"latto","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"dgt","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"KSCERATO","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"YEKINDAR","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"PR","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"NertZ","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"Jimpphat","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"b1t","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"HUASOPEEK","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"torzsi","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"molodoy","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"makazze","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"xertioN","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":19,"player_name":"sh1ro","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"kyousuke","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":19,"player_name":"tN1R","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"xelex","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"yuurih","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"XANTARES","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"HeavyGod","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"dumau","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"n1ssim","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"try","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"zorte","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Magnojez","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"luchov","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"zweih","rating":0.81}]},{"event_color":{"a":1.0,"b":0.976470589637756,"g":0.737254917621613,"r":0.0823529437184334},"event_index":21,"event_name":"Thunderpick WC","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":12,"player_name":"KSCERATO","rating":1.34},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"Magnojez","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"m0NESY","rating":1.24},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"luchov","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Jimpphat","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"latto","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"zorte","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"molodoy","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Wicadia","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"NiKo","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HUASOPEEK","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"zweih","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"YEKINDAR","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dumau","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"try","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"XANTARES","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"yuurih","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dgt","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"kyousuke","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"n1ssim","rating":0.84}]},{"event_color":{"a":1.0,"b":0.0,"g":0.0,"r":0.831372559070587},"event_index":20,"event_name":"StarLadder StarSeries Fall","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":13,"player_name":"ZywOo","rating":1.5},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"KSCERATO","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"Jimpphat","rating":1.15},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"ropz","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"w0nderful","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"insani","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xertioN","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Wicadia","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"flameZ","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xelex","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Spinx","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"b1t","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"molodoy","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"YEKINDAR","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"makazze","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"nqz","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"XANTARES","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"yuurih","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"PR","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"torzsi","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"tenzy","rating":0.83}]},{"event_color":{"a":1.0,"b":0.400000005960464,"g":0.976470589637756,"r":0.87058824300766},"event_index":19,"event_name":"FISSURE Playground 3","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":13,"player_name":"latto","rating":1.31},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"NertZ","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"nqz","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"n1ssim","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"insani","rating":1.14},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"HeavyGod","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dgt","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"KSCERATO","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"molodoy","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"phzy","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Staehr","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Magnojez","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"tenzy","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"dumau","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"910","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"try","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"YEKINDAR","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"zorte","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HUASOPEEK","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"jabbi","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"Tauson","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"frozen","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"REZ","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"zweih","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"yuurih","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"luchov","rating":0.82},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"hypex","rating":0.81}]},{"event_color":{"a":1.0,"b":0.254901975393295,"g":0.113725490868092,"r":0.976470589637756},"event_index":18,"event_name":"BLAST Open Porto","event_tier_index":2,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":12,"player_name":"donk","rating":1.4},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"m0NESY","rating":1.35},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"sh1ro","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"ZywOo","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"xelex","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"tN1R","rating":1.18},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"Spinx","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dem0n","rating":1.28},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"KSCERATO","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dumau","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Jimpphat","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"YEKINDAR","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"HeavyGod","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"PR","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"xertioN","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"try","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"kyousuke","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"latto","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"NertZ","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"ropz","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"molodoy","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"makazze","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"torzsi","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"NiKo","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xfl0ud","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"w0nderful","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Wicadia","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dziugss","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"flameZ","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"XANTARES","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"dgt","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"b1t","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"yuurih","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"cmtry","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"n1ssim","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"HUASOPEEK","rating":0.85},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"luchov","rating":0.77}]},{"event_color":{"a":1.0,"b":0.43529412150383,"g":0.815686285495758,"r":0.95686274766922},"event_index":17,"event_name":"Esports World Cup","event_tier_index":1,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":17,"player_name":"donk","rating":1.5},{"award_type":2,"custom_award_value":1.25,"maps_played":7,"player_name":"m0NESY","rating":1.56},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"ZywOo","rating":1.34},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"tenzy","rating":1.27},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"try","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"KSCERATO","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"molodoy","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"dem0n","rating":1.15},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"sh1ro","rating":1.14},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"xfl0ud","rating":1.13},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"latto","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"nqz","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HUASOPEEK","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"flameZ","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"kyousuke","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"Tauson","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"XANTARES","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Staehr","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"frozen","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"torzsi","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"xertioN","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"HeavyGod","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"NiKo","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"b1t","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"n1ssim","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"910","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"insani","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"zweih","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"dumau","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"dziugss","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"NertZ","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"w0nderful","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"makazze","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"hypex","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"REZ","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"luchov","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Spinx","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"esenthial","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Wicadia","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"YEKINDAR","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"ropz","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"Magnojez","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Jimpphat","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"tN1R","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"cmtry","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"jabbi","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"yuurih","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"phzy","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dgt","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"xelex","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"zorte","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"PR","rating":0.86},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Techno","rating":0.86}]},{"event_color":{"a":1.0,"b":0.556862771511078,"g":0.137254908680916,"r":0.0431372560560703},"event_index":16,"event_name":"BLAST Bounty Season 2","event_tier_index":5,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":10,"player_name":"Spinx","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":10,"player_name":"torzsi","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"910","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"donk","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"Staehr","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"tenzy","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"xelex","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"phzy","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"PR","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"sh1ro","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"frozen","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"jabbi","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"xertioN","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"tN1R","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"Techno","rating":0.83}]},{"event_color":{"a":1.0,"b":0.149019613862038,"g":0.843137264251709,"r":0.996078431606293},"event_index":15,"event_name":"XSE Pro League","event_tier_index":5,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":16,"player_name":"HUASOPEEK","rating":1.19},{"award_type":2,"custom_award_value":1.25,"maps_played":7,"player_name":"Magnojez","rating":1.44},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"frozen","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"luchov","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"zweih","rating":1.15},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"dgt","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"insani","rating":1.24},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"zorte","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"nqz","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"esenthial","rating":1.0}]},{"event_color":{"a":1.0,"b":0.243137255311012,"g":0.0313725508749485,"r":0.0274509806185961},"event_index":14,"event_name":"IEM Cologne","event_tier_index":0,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":20,"player_name":"m0NESY","rating":1.25},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"ZywOo","rating":1.42},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"donk","rating":1.34},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"HeavyGod","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"Wicadia","rating":1.24},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"sh1ro","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"molodoy","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":20,"player_name":"NiKo","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"YEKINDAR","rating":1.17},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"yuurih","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":20,"player_name":"kyousuke","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"b1t","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"luchov","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"torzsi","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"KSCERATO","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"ropz","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"dziugss","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"latto","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"xertioN","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"flameZ","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"Magnojez","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"XANTARES","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"910","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dumau","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"dgt","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"w0nderful","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"HUASOPEEK","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"nota","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Spinx","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"dem0n","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"makazze","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"tN1R","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"zorte","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"cmtry","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"xelex","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"lauNX","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"zweih","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"NertZ","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"Techno","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"esenthial","rating":0.86},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"n1ssim","rating":0.66}]},{"event_color":{"a":1.0,"b":0.309803932905197,"g":0.168627455830574,"r":0.184313729405403},"event_index":13,"event_name":"CS Asia Championships","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":14,"player_name":"latto","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":10,"player_name":"insani","rating":1.4},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"xertioN","rating":1.28},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"910","rating":1.24},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"kyousuke","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"m0NESY","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"dumau","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"xelex","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"n1ssim","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"NiKo","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"torzsi","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"Spinx","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"zweih","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"Techno","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"nota","rating":0.89},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"esenthial","rating":0.84}]},{"event_color":{"a":1.0,"b":0.243137255311012,"g":0.0313725508749485,"r":0.0274509806185961},"event_index":12,"event_name":"IEM Atlanta","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":16,"player_name":"w0nderful","rating":1.31},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"latto","rating":1.32},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"ZywOo","rating":1.27},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"b1t","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"REZ","rating":1.18},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"hypex","rating":1.13},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"Tauson","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dem0n","rating":1.24},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"dumau","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"frozen","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Staehr","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dziugss","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"Magnojez","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"jabbi","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"ropz","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":19,"player_name":"PR","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"makazze","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"zorte","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"flameZ","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"cmtry","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"n1ssim","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"try","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"lauNX","rating":0.86},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"phzy","rating":0.85},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"esenthial","rating":0.83}]},{"event_color":{"a":1.0,"b":0.18823529779911,"g":0.87058824300766,"r":0.905882358551025},"event_index":11,"event_name":"PGL Astana","event_tier_index":4,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":14,"player_name":"donk","rating":1.61},{"award_type":2,"custom_award_value":1.25,"maps_played":13,"player_name":"molodoy","rating":1.36},{"award_type":2,"custom_award_value":1.25,"maps_played":17,"player_name":"xertioN","rating":1.33},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"luchov","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":18,"player_name":"m0NESY","rating":1.27},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"dgt","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":18,"player_name":"kyousuke","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"sh1ro","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"tN1R","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"KSCERATO","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"HeavyGod","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"910","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"Wicadia","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"YEKINDAR","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":18,"player_name":"NiKo","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"XANTARES","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"NertZ","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"torzsi","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":18,"player_name":"tenzy","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"xelex","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"yuurih","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"zweih","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"HUASOPEEK","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":17,"player_name":"Spinx","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Techno","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xfl0ud","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"nota","rating":0.92}]},{"event_color":{"a":1.0,"b":0.0745098069310188,"g":0.427450984716415,"r":0.713725507259369},"event_index":10,"event_name":" BLAST Rivals Season 1","event_tier_index":3,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":11,"player_name":"ZywOo","rating":1.34},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"w0nderful","rating":1.27},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"makazze","rating":1.25},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"flameZ","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"ropz","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"HeavyGod","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"dem0n","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"frozen","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"REZ","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"Staehr","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"PR","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"YEKINDAR","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"phzy","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"b1t","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"molodoy","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"jabbi","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"dziugss","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"KSCERATO","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"NertZ","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Tauson","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"hypex","rating":0.86},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"yuurih","rating":0.78},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"cmtry","rating":0.78}]},{"event_color":{"a":1.0,"b":0.243137255311012,"g":0.0313725508749485,"r":0.0274509806185961},"event_index":9,"event_name":"IEM Rio","event_tier_index":3,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":15,"player_name":"ZywOo","rating":1.39},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"m0NESY","rating":1.48},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"KSCERATO","rating":1.25},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"donk","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"yuurih","rating":1.17},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"ropz","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"tN1R","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"makazze","rating":1.22},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"w0nderful","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"dumau","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Wicadia","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"b1t","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"XANTARES","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"flameZ","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"HeavyGod","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"NiKo","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"NertZ","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"xertioN","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"sh1ro","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"YEKINDAR","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Spinx","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":4,"player_name":"try","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"kyousuke","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Jimpphat","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"molodoy","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"esenthial","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"latto","rating":0.85},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"torzsi","rating":0.83},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"n1ssim","rating":0.8}]},{"event_color":{"a":1.0,"b":0.39099994301796,"g":0.689999997615814,"r":0.0},"event_index":8,"event_name":"PGL Bucharest","event_tier_index":5,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":15,"player_name":"cmtry","rating":1.24},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"dziugss","rating":1.26},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"jabbi","rating":1.24},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"zweih","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"esenthial","rating":1.21},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"dem0n","rating":1.16},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"lauNX","rating":1.14},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"Staehr","rating":1.13},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"phzy","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"latto","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"insani","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"910","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"Techno","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"dumau","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"nota","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"n1ssim","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"frozen","rating":0.79}]},{"event_color":{"a":1.0,"b":0.254901975393295,"g":0.113725490868092,"r":0.976470589637756},"event_index":7,"event_name":"BLAST Open Rotterdam","event_tier_index":3,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":11,"player_name":"ropz","rating":1.32},{"award_type":2,"custom_award_value":1.25,"maps_played":8,"player_name":"donk","rating":1.61},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"ZywOo","rating":1.47},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"flameZ","rating":1.44},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"makazze","rating":1.22},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"Wicadia","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"KSCERATO","rating":1.27},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"m0NESY","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"sh1ro","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"molodoy","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"esenthial","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"kyousuke","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"zweih","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"XANTARES","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"b1t","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"910","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"HUASOPEEK","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"YEKINDAR","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"Techno","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"w0nderful","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"frozen","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"luchov","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"NiKo","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"nota","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"Spinx","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"xertioN","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"yuurih","rating":0.94},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"Jimpphat","rating":0.88},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"dgt","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"tN1R","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"torzsi","rating":0.83}]},{"event_color":{"a":1.0,"b":0.0,"g":0.894117653369904,"r":0.921568632125854},"event_index":6,"event_name":"ESL Pro League Season 23","event_tier_index":5,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":9,"player_name":"makazze","rating":1.38},{"award_type":2,"custom_award_value":1.25,"maps_played":8,"player_name":"phzy","rating":1.38},{"award_type":2,"custom_award_value":1.25,"maps_played":9,"player_name":"w0nderful","rating":1.25},{"award_type":2,"custom_award_value":1.25,"maps_played":10,"player_name":"Wicadia","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"Staehr","rating":1.25},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"Jimpphat","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"b1t","rating":1.19},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"Spinx","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"lauNX","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"jabbi","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"xertioN","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"latto","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"tN1R","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dziugss","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"dumau","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"dem0n","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"XANTARES","rating":0.95},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"n1ssim","rating":0.93},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"torzsi","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"cmtry","rating":0.86},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"donk","rating":0.82},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"910","rating":0.79},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"sh1ro","rating":0.74},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"Techno","rating":0.74}]},{"event_color":{"a":1.0,"b":0.592156887054443,"g":0.411764711141586,"r":0.062745101749897},"event_index":5,"event_name":"PGL Cluj-Napoca","event_tier_index":2,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":15,"player_name":"ZywOo","rating":1.39},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"m0NESY","rating":1.33},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"flameZ","rating":1.29},{"award_type":2,"custom_award_value":1.25,"maps_played":11,"player_name":"NiKo","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"torzsi","rating":1.14},{"award_type":2,"custom_award_value":1.25,"maps_played":19,"player_name":"910","rating":1.14},{"award_type":2,"custom_award_value":1.25,"maps_played":16,"player_name":"xertioN","rating":1.13},{"award_type":2,"custom_award_value":1.25,"maps_played":15,"player_name":"ropz","rating":1.1},{"award_type":2,"custom_award_value":1.25,"maps_played":23,"player_name":"zweih","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"Staehr","rating":1.24},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"HeavyGod","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"kyousuke","rating":1.2},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"lauNX","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"XANTARES","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"molodoy","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"b1t","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"KSCERATO","rating":1.15},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"cmtry","rating":1.12},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"Spinx","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"Wicadia","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"dziugss","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"makazze","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"nqz","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"esenthial","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"phzy","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":15,"player_name":"w0nderful","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":16,"player_name":"Jimpphat","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"YEKINDAR","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"frozen","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":13,"player_name":"dem0n","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":19,"player_name":"Techno","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"yuurih","rating":0.91},{"award_type":3,"custom_award_value":1.0,"maps_played":23,"player_name":"nota","rating":0.9},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"jabbi","rating":0.83}]},{"event_color":{"a":1.0,"b":0.243137255311012,"g":0.0313725508749485,"r":0.0274509806185961},"event_index":4,"event_name":"IEM Kraków","event_tier_index":1,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":12,"player_name":"ZywOo","rating":1.59},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"donk","rating":1.38},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"sh1ro","rating":1.28},{"award_type":2,"custom_award_value":1.25,"maps_played":12,"player_name":"flameZ","rating":1.23},{"award_type":2,"custom_award_value":1.25,"maps_played":20,"player_name":"KSCERATO","rating":1.15},{"award_type":2,"custom_award_value":1.25,"maps_played":14,"player_name":"Spinx","rating":1.13},{"award_type":2,"custom_award_value":1.25,"maps_played":20,"player_name":"molodoy","rating":1.08},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"kyousuke","rating":1.25},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"m0NESY","rating":1.21},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"910","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"zweih","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"phzy","rating":1.13},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"NiKo","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"b1t","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"ropz","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"jabbi","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":10,"player_name":"HeavyGod","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":20,"player_name":"YEKINDAR","rating":1.09},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"lauNX","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":7,"player_name":"frozen","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":12,"player_name":"tN1R","rating":1.05},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dem0n","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"makazze","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"torzsi","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"XANTARES","rating":1.02},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"dziugss","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":11,"player_name":"Staehr","rating":1.01},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"xertioN","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":14,"player_name":"Jimpphat","rating":0.99},{"award_type":3,"custom_award_value":1.0,"maps_played":20,"player_name":"yuurih","rating":0.96},{"award_type":3,"custom_award_value":1.0,"maps_played":9,"player_name":"Wicadia","rating":0.92},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"Techno","rating":0.88},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"cmtry","rating":0.87},{"award_type":3,"custom_award_value":1.0,"maps_played":6,"player_name":"nota","rating":0.82},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"w0nderful","rating":0.82}]},{"event_color":{"a":1.0,"b":0.55859375,"g":0.136170864105225,"r":0.04364013671875},"event_index":3,"event_name":"BLAST Bounty Season 1","event_tier_index":5,"players":[{"award_type":1,"custom_award_value":3.0,"maps_played":8,"player_name":"NiKo","rating":1.2},{"award_type":2,"custom_award_value":1.25,"maps_played":8,"player_name":"nota","rating":1.14},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"REZ","rating":1.26},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"xfl0ud","rating":1.23},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"molodoy","rating":1.18},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"m0NESY","rating":1.17},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"flameZ","rating":1.16},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"YEKINDAR","rating":1.11},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"donk","rating":1.1},{"award_type":3,"custom_award_value":1.0,"maps_played":8,"player_name":"zweih","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"tN1R","rating":1.07},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"NertZ","rating":1.06},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"ZywOo","rating":1.04},{"award_type":3,"custom_award_value":1.0,"maps_played":3,"player_name":"sh1ro","rating":1.03},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"hypex","rating":1.0},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"KSCERATO","rating":0.98},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"ropz","rating":0.97},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"Tauson","rating":0.82},{"award_type":3,"custom_award_value":1.0,"maps_played":5,"player_name":"yuurih","rating":0.81},{"award_type":3,"custom_award_value":1.0,"maps_played":2,"player_name":"PR","rating":0.78}]}],"evp_weight":1.25,"mvp_weight":3.0,"rating_baseline":1.0,"rating_exponent":1.0}
+{
+	"applied_default_hash": "fc4818b5b2c0a09cfc3e130fa369d3f7f1d8a4bf886d04ab2b52dd5cd70c3498",
+	"average_weight": 0.0,
+	"custom_order": [
+		"ZywOo",
+		"donk",
+		"m0NESY",
+		"KSCERATO",
+		"molodoy",
+		"flameZ",
+		"ropz",
+		"latto",
+		"sh1ro",
+		"kyousuke",
+		"xertioN",
+		"YEKINDAR",
+		"NiKo",
+		"w0nderful",
+		"HeavyGod",
+		"b1t",
+		"Spinx",
+		"makazze",
+		"Wicadia",
+		"910",
+		"torzsi",
+		"Magnojez",
+		"Staehr",
+		"dem0n",
+		"try",
+		"insani",
+		"HUASOPEEK",
+		"dumau",
+		"dziugss",
+		"frozen",
+		"tenzy",
+		"Jimpphat",
+		"phzy",
+		"nqz",
+		"PR",
+		"XANTARES",
+		"xfl0ud",
+		"xelex",
+		"luchov",
+		"REZ",
+		"tN1R",
+		"jabbi",
+		"NertZ",
+		"dgt",
+		"Tauson",
+		"zweih",
+		"syph0",
+		"zorte",
+		"lauNX",
+		"yuurih",
+		"hypex",
+		"cmtry",
+		"esenthial",
+		"nota",
+		"Techno",
+		"n1ssim"
+	],
+	"default_snapshot": {
+		"BLAST Bounty Season 1": [
+			"NiKo",
+			"nota",
+			"REZ",
+			"xfl0ud",
+			"molodoy",
+			"m0NESY",
+			"flameZ",
+			"YEKINDAR",
+			"donk",
+			"zweih",
+			"tN1R",
+			"NertZ",
+			"ZywOo",
+			"sh1ro",
+			"hypex",
+			"KSCERATO",
+			"ropz",
+			"Tauson",
+			"yuurih",
+			"PR"
+		],
+		"BLAST Bounty Season 2": [
+			"Spinx",
+			"torzsi",
+			"910",
+			"donk",
+			"Staehr",
+			"tenzy",
+			"xelex",
+			"phzy",
+			"PR",
+			"sh1ro",
+			"frozen",
+			"jabbi",
+			"xertioN",
+			"tN1R",
+			"Techno"
+		],
+		"BLAST Open Porto": [
+			"donk",
+			"m0NESY",
+			"sh1ro",
+			"ZywOo",
+			"xelex",
+			"tN1R",
+			"Spinx",
+			"dem0n",
+			"KSCERATO",
+			"dumau",
+			"Jimpphat",
+			"YEKINDAR",
+			"HeavyGod",
+			"PR",
+			"xertioN",
+			"try",
+			"kyousuke",
+			"latto",
+			"NertZ",
+			"ropz",
+			"molodoy",
+			"makazze",
+			"torzsi",
+			"NiKo",
+			"xfl0ud",
+			"w0nderful",
+			"Wicadia",
+			"dziugss",
+			"flameZ",
+			"XANTARES",
+			"dgt",
+			"b1t",
+			"yuurih",
+			"cmtry",
+			"n1ssim",
+			"HUASOPEEK",
+			"luchov"
+		],
+		"BLAST Open Rotterdam": [
+			"ropz",
+			"donk",
+			"ZywOo",
+			"flameZ",
+			"makazze",
+			"Wicadia",
+			"KSCERATO",
+			"m0NESY",
+			"sh1ro",
+			"molodoy",
+			"esenthial",
+			"kyousuke",
+			"zweih",
+			"XANTARES",
+			"b1t",
+			"910",
+			"HUASOPEEK",
+			"YEKINDAR",
+			"Techno",
+			"w0nderful",
+			"frozen",
+			"luchov",
+			"NiKo",
+			"nota",
+			"Spinx",
+			"xertioN",
+			"yuurih",
+			"Jimpphat",
+			"dgt",
+			"tN1R",
+			"torzsi"
+		],
+		"BLAST Rivals Season 1": [
+			"ZywOo",
+			"w0nderful",
+			"makazze",
+			"flameZ",
+			"ropz",
+			"HeavyGod",
+			"dem0n",
+			"frozen",
+			"REZ",
+			"Staehr",
+			"PR",
+			"YEKINDAR",
+			"phzy",
+			"b1t",
+			"molodoy",
+			"jabbi",
+			"dziugss",
+			"KSCERATO",
+			"NertZ",
+			"Tauson",
+			"hypex",
+			"yuurih",
+			"cmtry"
+		],
+		"BLAST Rivals Season 2": [
+			"KSCERATO",
+			"molodoy",
+			"donk",
+			"m0NESY",
+			"ropz",
+			"flameZ",
+			"xfl0ud",
+			"kyousuke",
+			"sh1ro",
+			"xelex",
+			"PR",
+			"Spinx",
+			"xertioN",
+			"try",
+			"yuurih",
+			"latto",
+			"NertZ",
+			"NiKo",
+			"YEKINDAR",
+			"HeavyGod",
+			"tN1R",
+			"dziugss",
+			"torzsi",
+			"dumau",
+			"dem0n",
+			"ZywOo"
+		],
+		"CS Asia Championships": [
+			"latto",
+			"insani",
+			"xertioN",
+			"910",
+			"kyousuke",
+			"m0NESY",
+			"dumau",
+			"xelex",
+			"n1ssim",
+			"NiKo",
+			"torzsi",
+			"Spinx",
+			"zweih",
+			"Techno",
+			"nota",
+			"esenthial"
+		],
+		"ESL Pro League Season 23": [
+			"makazze",
+			"phzy",
+			"w0nderful",
+			"Wicadia",
+			"Staehr",
+			"Jimpphat",
+			"b1t",
+			"Spinx",
+			"lauNX",
+			"jabbi",
+			"xertioN",
+			"latto",
+			"tN1R",
+			"dziugss",
+			"dumau",
+			"dem0n",
+			"XANTARES",
+			"n1ssim",
+			"torzsi",
+			"cmtry",
+			"donk",
+			"910",
+			"sh1ro",
+			"Techno"
+		],
+		"ESL Pro League Season 24": [
+			"ZywOo",
+			"ropz",
+			"flameZ",
+			"m0NESY",
+			"Wicadia",
+			"Spinx",
+			"donk",
+			"NiKo",
+			"w0nderful",
+			"latto",
+			"dgt",
+			"KSCERATO",
+			"YEKINDAR",
+			"PR",
+			"NertZ",
+			"Jimpphat",
+			"b1t",
+			"HUASOPEEK",
+			"torzsi",
+			"molodoy",
+			"makazze",
+			"xertioN",
+			"sh1ro",
+			"kyousuke",
+			"tN1R",
+			"xelex",
+			"yuurih",
+			"XANTARES",
+			"HeavyGod",
+			"dumau",
+			"n1ssim",
+			"try",
+			"zorte",
+			"Magnojez",
+			"luchov",
+			"zweih"
+		],
+		"Esports World Cup": [
+			"donk",
+			"m0NESY",
+			"ZywOo",
+			"tenzy",
+			"try",
+			"KSCERATO",
+			"molodoy",
+			"dem0n",
+			"sh1ro",
+			"xfl0ud",
+			"latto",
+			"nqz",
+			"HUASOPEEK",
+			"flameZ",
+			"kyousuke",
+			"Tauson",
+			"XANTARES",
+			"Staehr",
+			"frozen",
+			"torzsi",
+			"xertioN",
+			"HeavyGod",
+			"NiKo",
+			"b1t",
+			"n1ssim",
+			"910",
+			"insani",
+			"zweih",
+			"dumau",
+			"dziugss",
+			"NertZ",
+			"w0nderful",
+			"makazze",
+			"hypex",
+			"REZ",
+			"luchov",
+			"Spinx",
+			"esenthial",
+			"Wicadia",
+			"YEKINDAR",
+			"ropz",
+			"Magnojez",
+			"Jimpphat",
+			"tN1R",
+			"cmtry",
+			"jabbi",
+			"yuurih",
+			"phzy",
+			"dgt",
+			"xelex",
+			"zorte",
+			"PR",
+			"Techno"
+		],
+		"FISSURE Playground 3": [
+			"latto",
+			"NertZ",
+			"nqz",
+			"n1ssim",
+			"insani",
+			"HeavyGod",
+			"dgt",
+			"KSCERATO",
+			"molodoy",
+			"phzy",
+			"Staehr",
+			"Magnojez",
+			"tenzy",
+			"dumau",
+			"910",
+			"try",
+			"YEKINDAR",
+			"zorte",
+			"HUASOPEEK",
+			"jabbi",
+			"Tauson",
+			"frozen",
+			"REZ",
+			"zweih",
+			"yuurih",
+			"luchov",
+			"hypex"
+		],
+		"IEM Atlanta": [
+			"w0nderful",
+			"latto",
+			"ZywOo",
+			"b1t",
+			"REZ",
+			"hypex",
+			"Tauson",
+			"dem0n",
+			"dumau",
+			"frozen",
+			"Staehr",
+			"dziugss",
+			"Magnojez",
+			"jabbi",
+			"ropz",
+			"PR",
+			"makazze",
+			"zorte",
+			"flameZ",
+			"cmtry",
+			"n1ssim",
+			"try",
+			"lauNX",
+			"phzy",
+			"esenthial"
+		],
+		"IEM Beijing": [
+			"xertioN",
+			"w0nderful",
+			"Spinx",
+			"torzsi",
+			"b1t",
+			"xelex",
+			"Techno",
+			"PR",
+			"kyousuke",
+			"try",
+			"HeavyGod",
+			"molodoy",
+			"m0NESY",
+			"HUASOPEEK",
+			"Magnojez",
+			"KSCERATO",
+			"910",
+			"YEKINDAR",
+			"latto",
+			"NiKo",
+			"frozen",
+			"NertZ",
+			"makazze",
+			"dgt",
+			"yuurih",
+			"dumau",
+			"esenthial",
+			"Jimpphat",
+			"zorte",
+			"XANTARES",
+			"Wicadia",
+			"zweih",
+			"luchov"
+		],
+		"IEM Cologne": [
+			"m0NESY",
+			"ZywOo",
+			"donk",
+			"HeavyGod",
+			"Wicadia",
+			"sh1ro",
+			"molodoy",
+			"NiKo",
+			"YEKINDAR",
+			"yuurih",
+			"kyousuke",
+			"b1t",
+			"luchov",
+			"torzsi",
+			"KSCERATO",
+			"ropz",
+			"dziugss",
+			"latto",
+			"xertioN",
+			"flameZ",
+			"Magnojez",
+			"XANTARES",
+			"910",
+			"dumau",
+			"dgt",
+			"w0nderful",
+			"HUASOPEEK",
+			"nota",
+			"Spinx",
+			"dem0n",
+			"makazze",
+			"tN1R",
+			"zorte",
+			"cmtry",
+			"xelex",
+			"lauNX",
+			"zweih",
+			"NertZ",
+			"Techno",
+			"esenthial",
+			"n1ssim"
+		],
+		"IEM Kraków": [
+			"ZywOo",
+			"donk",
+			"sh1ro",
+			"flameZ",
+			"KSCERATO",
+			"Spinx",
+			"molodoy",
+			"kyousuke",
+			"m0NESY",
+			"910",
+			"zweih",
+			"phzy",
+			"NiKo",
+			"b1t",
+			"ropz",
+			"jabbi",
+			"HeavyGod",
+			"YEKINDAR",
+			"lauNX",
+			"frozen",
+			"tN1R",
+			"dem0n",
+			"makazze",
+			"torzsi",
+			"XANTARES",
+			"dziugss",
+			"Staehr",
+			"xertioN",
+			"Jimpphat",
+			"yuurih",
+			"Wicadia",
+			"Techno",
+			"cmtry",
+			"nota",
+			"w0nderful"
+		],
+		"IEM Rio": [
+			"ZywOo",
+			"m0NESY",
+			"KSCERATO",
+			"donk",
+			"yuurih",
+			"ropz",
+			"tN1R",
+			"makazze",
+			"w0nderful",
+			"dumau",
+			"Wicadia",
+			"b1t",
+			"XANTARES",
+			"flameZ",
+			"HeavyGod",
+			"NiKo",
+			"NertZ",
+			"xertioN",
+			"sh1ro",
+			"YEKINDAR",
+			"Spinx",
+			"try",
+			"kyousuke",
+			"Jimpphat",
+			"molodoy",
+			"esenthial",
+			"latto",
+			"torzsi",
+			"n1ssim"
+		],
+		"PGL Astana": [
+			"donk",
+			"molodoy",
+			"xertioN",
+			"luchov",
+			"m0NESY",
+			"dgt",
+			"kyousuke",
+			"sh1ro",
+			"tN1R",
+			"KSCERATO",
+			"HeavyGod",
+			"910",
+			"Wicadia",
+			"YEKINDAR",
+			"NiKo",
+			"XANTARES",
+			"NertZ",
+			"torzsi",
+			"tenzy",
+			"xelex",
+			"yuurih",
+			"zweih",
+			"HUASOPEEK",
+			"Spinx",
+			"Techno",
+			"xfl0ud",
+			"nota"
+		],
+		"PGL Bucharest": [
+			"cmtry",
+			"dziugss",
+			"jabbi",
+			"zweih",
+			"esenthial",
+			"dem0n",
+			"lauNX",
+			"Staehr",
+			"phzy",
+			"latto",
+			"insani",
+			"910",
+			"Techno",
+			"dumau",
+			"nota",
+			"n1ssim",
+			"frozen"
+		],
+		"PGL Cluj-Napoca": [
+			"ZywOo",
+			"m0NESY",
+			"flameZ",
+			"NiKo",
+			"torzsi",
+			"910",
+			"xertioN",
+			"ropz",
+			"zweih",
+			"Staehr",
+			"HeavyGod",
+			"kyousuke",
+			"lauNX",
+			"XANTARES",
+			"molodoy",
+			"b1t",
+			"KSCERATO",
+			"cmtry",
+			"Spinx",
+			"Wicadia",
+			"dziugss",
+			"makazze",
+			"nqz",
+			"esenthial",
+			"phzy",
+			"w0nderful",
+			"Jimpphat",
+			"YEKINDAR",
+			"frozen",
+			"dem0n",
+			"Techno",
+			"yuurih",
+			"nota",
+			"jabbi"
+		],
+		"PGL Masters Bucharest": [
+			"YEKINDAR",
+			"zorte",
+			"ZywOo",
+			"PR",
+			"molodoy",
+			"syph0",
+			"dem0n",
+			"w0nderful",
+			"donk",
+			"latto",
+			"Magnojez",
+			"Jimpphat",
+			"Spinx",
+			"KSCERATO",
+			"b1t",
+			"torzsi",
+			"xertioN",
+			"makazze",
+			"ropz",
+			"dumau",
+			"flameZ",
+			"yuurih",
+			"HeavyGod",
+			"xelex",
+			"xfl0ud",
+			"try",
+			"HUASOPEEK",
+			"n1ssim",
+			"sh1ro",
+			"dziugss",
+			"luchov",
+			"910",
+			"Wicadia",
+			"tN1R",
+			"Techno",
+			"NertZ",
+			"dgt",
+			"XANTARES"
+		],
+		"StarLadder StarSeries Fall": [
+			"ZywOo",
+			"KSCERATO",
+			"Jimpphat",
+			"ropz",
+			"w0nderful",
+			"insani",
+			"xertioN",
+			"Wicadia",
+			"flameZ",
+			"xelex",
+			"Spinx",
+			"b1t",
+			"molodoy",
+			"YEKINDAR",
+			"makazze",
+			"nqz",
+			"XANTARES",
+			"yuurih",
+			"PR",
+			"torzsi",
+			"tenzy"
+		],
+		"Thunderpick WC": [
+			"KSCERATO",
+			"Magnojez",
+			"m0NESY",
+			"luchov",
+			"Jimpphat",
+			"latto",
+			"zorte",
+			"molodoy",
+			"Wicadia",
+			"NiKo",
+			"HUASOPEEK",
+			"zweih",
+			"YEKINDAR",
+			"dumau",
+			"try",
+			"XANTARES",
+			"yuurih",
+			"dgt",
+			"kyousuke",
+			"n1ssim"
+		],
+		"XSE Pro League": [
+			"HUASOPEEK",
+			"Magnojez",
+			"frozen",
+			"luchov",
+			"zweih",
+			"dgt",
+			"insani",
+			"zorte",
+			"nqz",
+			"esenthial"
+		]
+	},
+	"event_tier_dict": {
+		"A": 2.0,
+		"B": 1.5,
+		"C": 1.3,
+		"D": 1.15,
+		"F": 1.0,
+		"S": 3.5,
+		"major": 5.0
+	},
+	"events": [
+		{
+			"default_id": "BLAST Rivals Season 2",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.0745098069310188,
+				"g": 0.427450984716415,
+				"r": 0.713725507259369
+			},
+			"event_index": 25,
+			"event_name": "BLAST Rivals Season 2",
+			"event_tier_index": 2,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 10,
+					"player_name": "KSCERATO",
+					"rating": 1.55
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 7,
+					"player_name": "ropz",
+					"rating": 1.32
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 10,
+					"player_name": "molodoy",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "donk",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "m0NESY",
+					"rating": 1.24
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "flameZ",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "xfl0ud",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "kyousuke",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "sh1ro",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "xelex",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "PR",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "Spinx",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "xertioN",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "try",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "yuurih",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "latto",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "NertZ",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "NiKo",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "YEKINDAR",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "HeavyGod",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "tN1R",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "dziugss",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "torzsi",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "dumau",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "dem0n",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "ZywOo",
+					"rating": 0.91
+				}
+			]
+		},
+		{
+			"default_id": "IEM Beijing",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.243137255311012,
+				"g": 0.0313725508749485,
+				"r": 0.0274509806185961
+			},
+			"event_index": 24,
+			"event_name": "IEM Beijing",
+			"event_tier_index": 2,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 11,
+					"player_name": "xertioN",
+					"rating": 1.28
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "w0nderful",
+					"rating": 1.42
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "Spinx",
+					"rating": 1.33
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "torzsi",
+					"rating": 1.33
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "b1t",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "xelex",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "Techno",
+					"rating": 1.18
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "PR",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "kyousuke",
+					"rating": 1.29
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "try",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "HeavyGod",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "molodoy",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "m0NESY",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "HUASOPEEK",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "Magnojez",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "KSCERATO",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "YEKINDAR",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "910",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "latto",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "NiKo",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "frozen",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "NertZ",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "makazze",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "dgt",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "yuurih",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "dumau",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "esenthial",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "Jimpphat",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "zorte",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "XANTARES",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "Wicadia",
+					"rating": 0.88
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "zweih",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "luchov",
+					"rating": 0.79
+				}
+			]
+		},
+		{
+			"default_id": "PGL Masters Bucharest",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.898039221763611,
+				"g": 0.313725501298904,
+				"r": 0.137254908680916
+			},
+			"event_index": 23,
+			"event_name": "PGL Masters Bucharest",
+			"event_tier_index": 2,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 21,
+					"player_name": "YEKINDAR",
+					"rating": 1.27
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "zorte",
+					"rating": 1.31
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "ZywOo",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "PR",
+					"rating": 1.19
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 21,
+					"player_name": "molodoy",
+					"rating": 1.18
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "syph0",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dem0n",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "w0nderful",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "donk",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "latto",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Magnojez",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "Jimpphat",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "Spinx",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 21,
+					"player_name": "KSCERATO",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "b1t",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "torzsi",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "xertioN",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "makazze",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "ropz",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dumau",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "flameZ",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 21,
+					"player_name": "yuurih",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HeavyGod",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "xelex",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xfl0ud",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "try",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HUASOPEEK",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "n1ssim",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "sh1ro",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dziugss",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "luchov",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "910",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "Wicadia",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "tN1R",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Techno",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "NertZ",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dgt",
+					"rating": 0.85
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "XANTARES",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "ESL Pro League Season 24",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.0,
+				"g": 0.894117653369904,
+				"r": 0.921568632125854
+			},
+			"event_index": 22,
+			"event_name": "ESL Pro League Season 24",
+			"event_tier_index": 3,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 16,
+					"player_name": "ZywOo",
+					"rating": 1.44
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "ropz",
+					"rating": 1.31
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "flameZ",
+					"rating": 1.3
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "m0NESY",
+					"rating": 1.28
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "Wicadia",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "Spinx",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "donk",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "NiKo",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "w0nderful",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "latto",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "dgt",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "KSCERATO",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "YEKINDAR",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "PR",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "NertZ",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "Jimpphat",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "b1t",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "HUASOPEEK",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "torzsi",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "molodoy",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "makazze",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "xertioN",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 19,
+					"player_name": "sh1ro",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "kyousuke",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 19,
+					"player_name": "tN1R",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "xelex",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "yuurih",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "XANTARES",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "HeavyGod",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "dumau",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "n1ssim",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "try",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "zorte",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Magnojez",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "luchov",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "zweih",
+					"rating": 0.81
+				}
+			]
+		},
+		{
+			"default_id": "Thunderpick WC",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.976470589637756,
+				"g": 0.737254917621613,
+				"r": 0.0823529437184334
+			},
+			"event_index": 21,
+			"event_name": "Thunderpick WC",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 12,
+					"player_name": "KSCERATO",
+					"rating": 1.34
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "Magnojez",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "m0NESY",
+					"rating": 1.24
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "luchov",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Jimpphat",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "latto",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "zorte",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "molodoy",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Wicadia",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "NiKo",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HUASOPEEK",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "zweih",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "YEKINDAR",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dumau",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "try",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "XANTARES",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "yuurih",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dgt",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "kyousuke",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "n1ssim",
+					"rating": 0.84
+				}
+			]
+		},
+		{
+			"default_id": "StarLadder StarSeries Fall",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.0,
+				"g": 0.0,
+				"r": 0.831372559070587
+			},
+			"event_index": 20,
+			"event_name": "StarLadder StarSeries Fall",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 13,
+					"player_name": "ZywOo",
+					"rating": 1.5
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "KSCERATO",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "Jimpphat",
+					"rating": 1.15
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "ropz",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "w0nderful",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "insani",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xertioN",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Wicadia",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "flameZ",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xelex",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Spinx",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "b1t",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "molodoy",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "YEKINDAR",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "makazze",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "nqz",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "XANTARES",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "yuurih",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "PR",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "torzsi",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "tenzy",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "FISSURE Playground 3",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.400000005960464,
+				"g": 0.976470589637756,
+				"r": 0.87058824300766
+			},
+			"event_index": 19,
+			"event_name": "FISSURE Playground 3",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 13,
+					"player_name": "latto",
+					"rating": 1.31
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "NertZ",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "nqz",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "n1ssim",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "insani",
+					"rating": 1.14
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "HeavyGod",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dgt",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "KSCERATO",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "molodoy",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "phzy",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Staehr",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Magnojez",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "tenzy",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "dumau",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "910",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "try",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "YEKINDAR",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "zorte",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HUASOPEEK",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "jabbi",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "Tauson",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "frozen",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "REZ",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "zweih",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "yuurih",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "luchov",
+					"rating": 0.82
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "hypex",
+					"rating": 0.81
+				}
+			]
+		},
+		{
+			"default_id": "BLAST Open Porto",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.254901975393295,
+				"g": 0.113725490868092,
+				"r": 0.976470589637756
+			},
+			"event_index": 18,
+			"event_name": "BLAST Open Porto",
+			"event_tier_index": 2,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 12,
+					"player_name": "donk",
+					"rating": 1.4
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "m0NESY",
+					"rating": 1.35
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "sh1ro",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "ZywOo",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "xelex",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "tN1R",
+					"rating": 1.18
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "Spinx",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dem0n",
+					"rating": 1.28
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "KSCERATO",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dumau",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Jimpphat",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "YEKINDAR",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "HeavyGod",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "PR",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "xertioN",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "try",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "kyousuke",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "latto",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "NertZ",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "ropz",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "molodoy",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "makazze",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "torzsi",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "NiKo",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xfl0ud",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "w0nderful",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Wicadia",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dziugss",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "flameZ",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "XANTARES",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "dgt",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "b1t",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "yuurih",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "cmtry",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "n1ssim",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "HUASOPEEK",
+					"rating": 0.85
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "luchov",
+					"rating": 0.77
+				}
+			]
+		},
+		{
+			"default_id": "Esports World Cup",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.43529412150383,
+				"g": 0.815686285495758,
+				"r": 0.95686274766922
+			},
+			"event_index": 17,
+			"event_name": "Esports World Cup",
+			"event_tier_index": 1,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 17,
+					"player_name": "donk",
+					"rating": 1.5
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 7,
+					"player_name": "m0NESY",
+					"rating": 1.56
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "ZywOo",
+					"rating": 1.34
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "tenzy",
+					"rating": 1.27
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "try",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "KSCERATO",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "molodoy",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "dem0n",
+					"rating": 1.15
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "sh1ro",
+					"rating": 1.14
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "xfl0ud",
+					"rating": 1.13
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "latto",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "nqz",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HUASOPEEK",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "flameZ",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "kyousuke",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "Tauson",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "XANTARES",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Staehr",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "frozen",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "torzsi",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "xertioN",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "HeavyGod",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "NiKo",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "b1t",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "n1ssim",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "910",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "insani",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "zweih",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "dumau",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "dziugss",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "NertZ",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "w0nderful",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "makazze",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "hypex",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "REZ",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "luchov",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Spinx",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "esenthial",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Wicadia",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "YEKINDAR",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "ropz",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "Magnojez",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Jimpphat",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "tN1R",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "cmtry",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "jabbi",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "yuurih",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "phzy",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dgt",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "xelex",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "zorte",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "PR",
+					"rating": 0.86
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Techno",
+					"rating": 0.86
+				}
+			]
+		},
+		{
+			"default_id": "BLAST Bounty Season 2",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.556862771511078,
+				"g": 0.137254908680916,
+				"r": 0.0431372560560703
+			},
+			"event_index": 16,
+			"event_name": "BLAST Bounty Season 2",
+			"event_tier_index": 5,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 10,
+					"player_name": "Spinx",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 10,
+					"player_name": "torzsi",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "910",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "donk",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "Staehr",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "tenzy",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "xelex",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "phzy",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "PR",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "sh1ro",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "frozen",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "jabbi",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "xertioN",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "tN1R",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "Techno",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "XSE Pro League",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.149019613862038,
+				"g": 0.843137264251709,
+				"r": 0.996078431606293
+			},
+			"event_index": 15,
+			"event_name": "XSE Pro League",
+			"event_tier_index": 5,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 16,
+					"player_name": "HUASOPEEK",
+					"rating": 1.19
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 7,
+					"player_name": "Magnojez",
+					"rating": 1.44
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "frozen",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "luchov",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "zweih",
+					"rating": 1.15
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "dgt",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "insani",
+					"rating": 1.24
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "zorte",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "nqz",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "esenthial",
+					"rating": 1.0
+				}
+			]
+		},
+		{
+			"default_id": "IEM Cologne",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.243137255311012,
+				"g": 0.0313725508749485,
+				"r": 0.0274509806185961
+			},
+			"event_index": 14,
+			"event_name": "IEM Cologne",
+			"event_tier_index": 0,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 20,
+					"player_name": "m0NESY",
+					"rating": 1.25
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "ZywOo",
+					"rating": 1.42
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "donk",
+					"rating": 1.34
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "HeavyGod",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "Wicadia",
+					"rating": 1.24
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "sh1ro",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "molodoy",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 20,
+					"player_name": "NiKo",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "YEKINDAR",
+					"rating": 1.17
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "yuurih",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 20,
+					"player_name": "kyousuke",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "b1t",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "luchov",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "torzsi",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "KSCERATO",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "ropz",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "dziugss",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "latto",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "xertioN",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "flameZ",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "Magnojez",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "XANTARES",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "910",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dumau",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "dgt",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "w0nderful",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "HUASOPEEK",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "nota",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Spinx",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "dem0n",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "makazze",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "tN1R",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "zorte",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "cmtry",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "xelex",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "lauNX",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "zweih",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "NertZ",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "Techno",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "esenthial",
+					"rating": 0.86
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "n1ssim",
+					"rating": 0.66
+				}
+			]
+		},
+		{
+			"default_id": "CS Asia Championships",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.309803932905197,
+				"g": 0.168627455830574,
+				"r": 0.184313729405403
+			},
+			"event_index": 13,
+			"event_name": "CS Asia Championships",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 14,
+					"player_name": "latto",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 10,
+					"player_name": "insani",
+					"rating": 1.4
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "xertioN",
+					"rating": 1.28
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "910",
+					"rating": 1.24
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "kyousuke",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "m0NESY",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "dumau",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "xelex",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "n1ssim",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "NiKo",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "torzsi",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "Spinx",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "zweih",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "Techno",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "nota",
+					"rating": 0.89
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "esenthial",
+					"rating": 0.84
+				}
+			]
+		},
+		{
+			"default_id": "IEM Atlanta",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.243137255311012,
+				"g": 0.0313725508749485,
+				"r": 0.0274509806185961
+			},
+			"event_index": 12,
+			"event_name": "IEM Atlanta",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 16,
+					"player_name": "w0nderful",
+					"rating": 1.31
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "latto",
+					"rating": 1.32
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "ZywOo",
+					"rating": 1.27
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "b1t",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "REZ",
+					"rating": 1.18
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "hypex",
+					"rating": 1.13
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "Tauson",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dem0n",
+					"rating": 1.24
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "dumau",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "frozen",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Staehr",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dziugss",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "Magnojez",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "jabbi",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "ropz",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 19,
+					"player_name": "PR",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "makazze",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "zorte",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "flameZ",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "cmtry",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "n1ssim",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "try",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "lauNX",
+					"rating": 0.86
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "phzy",
+					"rating": 0.85
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "esenthial",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "PGL Astana",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.18823529779911,
+				"g": 0.87058824300766,
+				"r": 0.905882358551025
+			},
+			"event_index": 11,
+			"event_name": "PGL Astana",
+			"event_tier_index": 4,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 14,
+					"player_name": "donk",
+					"rating": 1.61
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 13,
+					"player_name": "molodoy",
+					"rating": 1.36
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 17,
+					"player_name": "xertioN",
+					"rating": 1.33
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "luchov",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 18,
+					"player_name": "m0NESY",
+					"rating": 1.27
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "dgt",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 18,
+					"player_name": "kyousuke",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "sh1ro",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "tN1R",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "KSCERATO",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "HeavyGod",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "910",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "Wicadia",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "YEKINDAR",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 18,
+					"player_name": "NiKo",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "XANTARES",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "NertZ",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "torzsi",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 18,
+					"player_name": "tenzy",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "xelex",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "yuurih",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "zweih",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "HUASOPEEK",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 17,
+					"player_name": "Spinx",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Techno",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xfl0ud",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "nota",
+					"rating": 0.92
+				}
+			]
+		},
+		{
+			"default_id": "BLAST Rivals Season 1",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.0745098069310188,
+				"g": 0.427450984716415,
+				"r": 0.713725507259369
+			},
+			"event_index": 10,
+			"event_name": " BLAST Rivals Season 1",
+			"event_tier_index": 3,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 11,
+					"player_name": "ZywOo",
+					"rating": 1.34
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "w0nderful",
+					"rating": 1.27
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "makazze",
+					"rating": 1.25
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "flameZ",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "ropz",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "HeavyGod",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "dem0n",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "frozen",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "REZ",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "Staehr",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "PR",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "YEKINDAR",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "phzy",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "b1t",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "molodoy",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "jabbi",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "dziugss",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "KSCERATO",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "NertZ",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Tauson",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "hypex",
+					"rating": 0.86
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "yuurih",
+					"rating": 0.78
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "cmtry",
+					"rating": 0.78
+				}
+			]
+		},
+		{
+			"default_id": "IEM Rio",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.243137255311012,
+				"g": 0.0313725508749485,
+				"r": 0.0274509806185961
+			},
+			"event_index": 9,
+			"event_name": "IEM Rio",
+			"event_tier_index": 3,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 15,
+					"player_name": "ZywOo",
+					"rating": 1.39
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "m0NESY",
+					"rating": 1.48
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "KSCERATO",
+					"rating": 1.25
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "donk",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "yuurih",
+					"rating": 1.17
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "ropz",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "tN1R",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "makazze",
+					"rating": 1.22
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "w0nderful",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "dumau",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Wicadia",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "b1t",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "XANTARES",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "flameZ",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "HeavyGod",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "NiKo",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "NertZ",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "xertioN",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "sh1ro",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "YEKINDAR",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Spinx",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 4,
+					"player_name": "try",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "kyousuke",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Jimpphat",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "molodoy",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "esenthial",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "latto",
+					"rating": 0.85
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "torzsi",
+					"rating": 0.83
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "n1ssim",
+					"rating": 0.8
+				}
+			]
+		},
+		{
+			"default_id": "PGL Bucharest",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.39099994301796,
+				"g": 0.689999997615814,
+				"r": 0.0
+			},
+			"event_index": 8,
+			"event_name": "PGL Bucharest",
+			"event_tier_index": 5,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 15,
+					"player_name": "cmtry",
+					"rating": 1.24
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "dziugss",
+					"rating": 1.26
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "jabbi",
+					"rating": 1.24
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "zweih",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "esenthial",
+					"rating": 1.21
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "dem0n",
+					"rating": 1.16
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "lauNX",
+					"rating": 1.14
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "Staehr",
+					"rating": 1.13
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "phzy",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "latto",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "insani",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "910",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "Techno",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "dumau",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "nota",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "n1ssim",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "frozen",
+					"rating": 0.79
+				}
+			]
+		},
+		{
+			"default_id": "BLAST Open Rotterdam",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.254901975393295,
+				"g": 0.113725490868092,
+				"r": 0.976470589637756
+			},
+			"event_index": 7,
+			"event_name": "BLAST Open Rotterdam",
+			"event_tier_index": 3,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 11,
+					"player_name": "ropz",
+					"rating": 1.32
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 8,
+					"player_name": "donk",
+					"rating": 1.61
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "ZywOo",
+					"rating": 1.47
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "flameZ",
+					"rating": 1.44
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "makazze",
+					"rating": 1.22
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "Wicadia",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "KSCERATO",
+					"rating": 1.27
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "m0NESY",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "sh1ro",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "molodoy",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "esenthial",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "kyousuke",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "zweih",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "XANTARES",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "b1t",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "910",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "HUASOPEEK",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "YEKINDAR",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "Techno",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "w0nderful",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "frozen",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "luchov",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "NiKo",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "nota",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "Spinx",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "xertioN",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "yuurih",
+					"rating": 0.94
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "Jimpphat",
+					"rating": 0.88
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "dgt",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "tN1R",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "torzsi",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "ESL Pro League Season 23",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.0,
+				"g": 0.894117653369904,
+				"r": 0.921568632125854
+			},
+			"event_index": 6,
+			"event_name": "ESL Pro League Season 23",
+			"event_tier_index": 5,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 9,
+					"player_name": "makazze",
+					"rating": 1.38
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 8,
+					"player_name": "phzy",
+					"rating": 1.38
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 9,
+					"player_name": "w0nderful",
+					"rating": 1.25
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 10,
+					"player_name": "Wicadia",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "Staehr",
+					"rating": 1.25
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "Jimpphat",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "b1t",
+					"rating": 1.19
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "Spinx",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "lauNX",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "jabbi",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "xertioN",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "latto",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "tN1R",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dziugss",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "dumau",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "dem0n",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "XANTARES",
+					"rating": 0.95
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "n1ssim",
+					"rating": 0.93
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "torzsi",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "cmtry",
+					"rating": 0.86
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "donk",
+					"rating": 0.82
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "910",
+					"rating": 0.79
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "sh1ro",
+					"rating": 0.74
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "Techno",
+					"rating": 0.74
+				}
+			]
+		},
+		{
+			"default_id": "PGL Cluj-Napoca",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.592156887054443,
+				"g": 0.411764711141586,
+				"r": 0.062745101749897
+			},
+			"event_index": 5,
+			"event_name": "PGL Cluj-Napoca",
+			"event_tier_index": 2,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 15,
+					"player_name": "ZywOo",
+					"rating": 1.39
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "m0NESY",
+					"rating": 1.33
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "flameZ",
+					"rating": 1.29
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 11,
+					"player_name": "NiKo",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "torzsi",
+					"rating": 1.14
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 19,
+					"player_name": "910",
+					"rating": 1.14
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 16,
+					"player_name": "xertioN",
+					"rating": 1.13
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 15,
+					"player_name": "ropz",
+					"rating": 1.1
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 23,
+					"player_name": "zweih",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "Staehr",
+					"rating": 1.24
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "HeavyGod",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "kyousuke",
+					"rating": 1.2
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "lauNX",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "XANTARES",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "molodoy",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "b1t",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "KSCERATO",
+					"rating": 1.15
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "cmtry",
+					"rating": 1.12
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "Spinx",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "Wicadia",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "dziugss",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "makazze",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "nqz",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "esenthial",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "phzy",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 15,
+					"player_name": "w0nderful",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 16,
+					"player_name": "Jimpphat",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "YEKINDAR",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "frozen",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 13,
+					"player_name": "dem0n",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 19,
+					"player_name": "Techno",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "yuurih",
+					"rating": 0.91
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 23,
+					"player_name": "nota",
+					"rating": 0.9
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "jabbi",
+					"rating": 0.83
+				}
+			]
+		},
+		{
+			"default_id": "IEM Kraków",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.243137255311012,
+				"g": 0.0313725508749485,
+				"r": 0.0274509806185961
+			},
+			"event_index": 4,
+			"event_name": "IEM Kraków",
+			"event_tier_index": 1,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 12,
+					"player_name": "ZywOo",
+					"rating": 1.59
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "donk",
+					"rating": 1.38
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "sh1ro",
+					"rating": 1.28
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 12,
+					"player_name": "flameZ",
+					"rating": 1.23
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 20,
+					"player_name": "KSCERATO",
+					"rating": 1.15
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 14,
+					"player_name": "Spinx",
+					"rating": 1.13
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 20,
+					"player_name": "molodoy",
+					"rating": 1.08
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "kyousuke",
+					"rating": 1.25
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "m0NESY",
+					"rating": 1.21
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "910",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "zweih",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "phzy",
+					"rating": 1.13
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "NiKo",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "b1t",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "ropz",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "jabbi",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 10,
+					"player_name": "HeavyGod",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 20,
+					"player_name": "YEKINDAR",
+					"rating": 1.09
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "lauNX",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 7,
+					"player_name": "frozen",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 12,
+					"player_name": "tN1R",
+					"rating": 1.05
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dem0n",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "makazze",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "torzsi",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "XANTARES",
+					"rating": 1.02
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "dziugss",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 11,
+					"player_name": "Staehr",
+					"rating": 1.01
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "xertioN",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 14,
+					"player_name": "Jimpphat",
+					"rating": 0.99
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 20,
+					"player_name": "yuurih",
+					"rating": 0.96
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 9,
+					"player_name": "Wicadia",
+					"rating": 0.92
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "Techno",
+					"rating": 0.88
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "cmtry",
+					"rating": 0.87
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 6,
+					"player_name": "nota",
+					"rating": 0.82
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "w0nderful",
+					"rating": 0.82
+				}
+			]
+		},
+		{
+			"default_id": "BLAST Bounty Season 1",
+			"event_color": {
+				"a": 1.0,
+				"b": 0.55859375,
+				"g": 0.136170864105225,
+				"r": 0.04364013671875
+			},
+			"event_index": 3,
+			"event_name": "BLAST Bounty Season 1",
+			"event_tier_index": 5,
+			"players": [
+				{
+					"award_type": 1,
+					"custom_award_value": 3.0,
+					"maps_played": 8,
+					"player_name": "NiKo",
+					"rating": 1.2
+				},
+				{
+					"award_type": 2,
+					"custom_award_value": 1.25,
+					"maps_played": 8,
+					"player_name": "nota",
+					"rating": 1.14
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "REZ",
+					"rating": 1.26
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "xfl0ud",
+					"rating": 1.23
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "molodoy",
+					"rating": 1.18
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "m0NESY",
+					"rating": 1.17
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "flameZ",
+					"rating": 1.16
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "YEKINDAR",
+					"rating": 1.11
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "donk",
+					"rating": 1.1
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 8,
+					"player_name": "zweih",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "tN1R",
+					"rating": 1.07
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "NertZ",
+					"rating": 1.06
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "ZywOo",
+					"rating": 1.04
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 3,
+					"player_name": "sh1ro",
+					"rating": 1.03
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "hypex",
+					"rating": 1.0
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "KSCERATO",
+					"rating": 0.98
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "ropz",
+					"rating": 0.97
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "Tauson",
+					"rating": 0.82
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 5,
+					"player_name": "yuurih",
+					"rating": 0.81
+				},
+				{
+					"award_type": 3,
+					"custom_award_value": 1.0,
+					"maps_played": 2,
+					"player_name": "PR",
+					"rating": 0.78
+				}
+			]
+		}
+	],
+	"evp_weight": 1.25,
+	"format": 1,
+	"mvp_weight": 3.0,
+	"rating_baseline": 1.0,
+	"rating_exponent": 1.0
+}
